@@ -1,0 +1,1 @@
+This repo is a home for various mini-projects that involve writing well established protocols from scratch, as an excercise to better understand fundemental low level services. Currently focused on networking, file standards, and machine learning.
